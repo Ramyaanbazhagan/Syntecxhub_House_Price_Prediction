@@ -1,9 +1,0 @@
-feature,std_coef,raw_coef
-Latitude,-0.842319,-0.393497
-Longitude,-0.783080,-0.391013
-MedInc,0.680363,0.434399
-AveOccup,-0.222061,-0.306534
-AveRooms,-0.134447,-0.112733
-HouseAge,0.122917,0.009884
-AveBedrms,0.112827,0.924026
-Population,0.047938,0.000051
