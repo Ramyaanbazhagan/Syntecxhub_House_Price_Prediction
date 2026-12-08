@@ -1,0 +1,36 @@
+Shape: (20640, 9)
+Missing values: 0 in every column
+Duplicates removed: 0
+Censored-price rows removed: 992
+Shape after cleaning: (19256, 9)
+Train: (15404, 8), Test: (3852, 8)
+
+F-scores:
+MedInc        11338.634835
+AveRooms       1134.903092
+AveOccup       1078.946909
+Latitude        334.307703
+AveBedrms       231.551657
+HouseAge         55.963375
+Longitude        33.511860
+Population        0.016781
+
+CV R² by number of features: {2: 0.4654, 3: 0.5144, 4: 0.5229, 5: 0.5332, 6: 0.5641, 7: 0.6323, 8: 0.6342}
+Selected 8 features: ['MedInc', 'HouseAge', 'AveRooms', 'AveBedrms', 'Population', 'AveOccup', 'Latitude', 'Longitude']
+
+Train RMSE = 0.5871 (~$58,712)   R² = 0.6352
+Test  RMSE = 0.5818 (~$58,184)   R² = 0.6434
+Baseline (predict mean) RMSE = 0.9745
+
+Example predictions on test data:
+        actual_$  predicted_$
+16221   247400.0     184743.0
+19836    65000.0      83299.0
+20614    58000.0      70969.0
+1348    160800.0     224742.0
+6014    116300.0     110895.0
+6148    143900.0     104655.0
+11306   171100.0     215998.0
+15953   260000.0     237227.0
+
+New house prediction: $239,950
